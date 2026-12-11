@@ -1,0 +1,70 @@
+class Solution {
+    public static boolean subsequence(String s,String t){
+        if(s.length()>t.length()){
+            return false;
+        }
+        int i=0;int j=0;
+        while(i<s.length()&& j<t.length()){
+            if(s.charAt(i)==t.charAt(j)){
+                i++;
+            }
+            j++;
+        }
+        return i==s.length();
+    }
+    public boolean canMakeSubsequence(String s, String t) {
+        int n=s.length();
+        int m=t.length();
+        int prefixEnd[]=new int[n+1];
+        int suffixStart[]=new int[n+1];
+        if(n>m){
+            return false;
+        }
+        if(subsequence(s,t)){
+            return true;
+        }
+        prefixEnd[0]=-1;
+        int j=0;
+        for(int i=1;i<n;i++){
+            while(j<m && s.charAt(i)!=t.charAt(j)){
+                j++;
+            }
+            if(j<m){
+                prefixEnd[i]=j;
+                j++;
+            }
+            else{
+                prefixEnd[i]=-1;
+            }
+        }
+        suffixStart[n]=m;
+        j=m-1;
+        for(int i=n-1;i>=0;i--){
+            while(j>=0 && s.charAt(i)!=t.charAt(j)){
+                j--;
+            }
+            if(j>=0){
+                suffixStart[i]=j;
+                j--;
+            }
+            else{
+                suffixStart[i]=-1;
+            }
+        }
+        for(int i=0;i<n;i++){
+            if(i>0 && prefixEnd[i]==-1){
+                continue;
+            }
+            if(suffixStart[i+1]==-1){
+                continue;
+            }
+            if((suffixStart[i+1]-prefixEnd[i])>=2){
+                return true;
+            }
+        }
+        return false;
+
+        
+
+    }
+}
