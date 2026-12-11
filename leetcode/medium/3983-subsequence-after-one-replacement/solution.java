@@ -25,7 +25,7 @@ class Solution {
         }
         prefixEnd[0]=-1;
         int j=0;
-        for(int i=1;i<n;i++){
+        for(int i=0;i<n;i++){
             while(j<m && s.charAt(i)!=t.charAt(j)){
                 j++;
             }
@@ -34,7 +34,7 @@ class Solution {
                 j++;
             }
             else{
-                prefixEnd[i]=-1;
+                prefixEnd[i+1]=-1;
             }
         }
         suffixStart[n]=m;
