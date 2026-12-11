@@ -30,7 +30,7 @@ class Solution {
                 j++;
             }
             if(j<m){
-                prefixEnd[i]=j;
+                prefixEnd[i+1]=j;
                 j++;
             }
             else{
