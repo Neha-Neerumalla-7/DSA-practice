@@ -47,8 +47,8 @@ Java
 
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 42.3 MB  
-**Submitted:** 2026-12-11T14:12:37.591Z  
+**Memory:** 41.8 MB  
+**Submitted:** 2026-12-11T14:13:20.917Z  
 
 ```java
 class Solution {
@@ -83,7 +83,7 @@ class Solution {
                 j++;
             }
             if(j<m){
-                prefixEnd[i]=j;
+                prefixEnd[i+1]=j;
                 j++;
             }
             else{
