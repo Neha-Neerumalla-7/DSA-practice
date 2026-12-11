@@ -47,8 +47,8 @@ Java
 
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 41.8 MB  
-**Submitted:** 2026-12-11T14:13:20.917Z  
+**Memory:** 42.2 MB  
+**Submitted:** 2026-12-11T14:14:12.425Z  
 
 ```java
 class Solution {
@@ -78,7 +78,7 @@ class Solution {
         }
         prefixEnd[0]=-1;
         int j=0;
-        for(int i=1;i<n;i++){
+        for(int i=0;i<n;i++){
             while(j<m && s.charAt(i)!=t.charAt(j)){
                 j++;
             }
@@ -87,7 +87,7 @@ class Solution {
                 j++;
             }
             else{
-                prefixEnd[i]=-1;
+                prefixEnd[i+1]=-1;
             }
         }
         suffixStart[n]=m;
