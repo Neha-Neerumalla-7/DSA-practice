@@ -1,0 +1,22 @@
+class Solution {
+    public int[][] merge(int[][] intervals) {
+        Arrays.sort(intervals,(a,b)-> Integer.compare(a[0],b[0]));
+        List <int[]> merged =new ArrayList<>(); 
+        int n=intervals.length;
+        int m=intervals[0].length;
+        int[] ans=intervals[0];
+        for(int i=1;i<n;i++){
+            if(intervals[i][0]<=ans[1]){
+                ans[1]=Math.max(ans[1],intervals[i][1]);
+            }
+            else{
+                merged.add(ans);
+                ans=intervals[i];
+            }
+        }
+        merged.add(ans);
+        return merged.toArray(new int[merged.size()][]);
+
+
+    }
+}
