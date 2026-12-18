@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given a string `s`, return  *the longest*   *palindromic*   *substring*  in `s`.
+Given a string `s`, return *the longest* *palindromic* *substring* in `s`.
 
  
 
@@ -31,15 +31,15 @@ Output: "bb"
 
  **Constraints:** 
 
-- 1 <= s.length <= 1000
-- s consist of only digits and English letters.
+- `1 <= s.length <= 1000`
+- `s` consist of only digits and English letters.
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 193 ms (beats 18.26%)  
-**Memory:** 42.9 MB (beats 89.84%)  
-**Submitted:** 2026-12-06T17:56:40.149Z  
+**Runtime:** 158 ms (beats 19.42%)  
+**Memory:** 43.2 MB (beats 54.27%)  
+**Submitted:** 2026-12-18T16:33:24.865Z  
 
 ```java
 class Solution {
